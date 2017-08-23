@@ -1,4 +1,4 @@
-
+## Script
 
 The easiest way to run demo of this project is to use this script, that is setting up everything.
 
