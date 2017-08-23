@@ -18,3 +18,11 @@ docker run --net="host" -p 5000:5000 restapifinal
 Juste replace _<here_put_authentification_token>_ with real github token, and You're ready to go!
 
 
+## Without script
+
+If You insist on setting it up yourself, here are things that are important:
+
+* in Environment.cs file You have to replave placeholder for real token
+* Mongo db is expected to be on localhost on default port 27017
+
+
