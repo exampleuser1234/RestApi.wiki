@@ -1,4 +1,6 @@
 
 This small service was made mainly to test skills and learn.
 
-It has rest api and uses mongoDB database.
+To check rest api documentation check **_rest api_** column.
+
+In _**How to run**_ column there are instuctions on how to set up project.
